@@ -32,7 +32,7 @@ Run `npm install fetch-filecache-for-crawling`.
 ## Usage
 
 ```js
-const fetch = require('fetch-filecache-for-crawling');
+import fetch from 'fetch-filecache-for-crawling';
 
 // URLs to crawl, some of which may be identical
 let urls = [
@@ -66,7 +66,7 @@ passed to `fetch` in the `options` parameter to change default behavior:
 For instance, you may do:
 
 ```js
-const fetch = require('fetch-filecache-for-crawling');
+import fetch from 'fetch-filecache-for-crawling';
 
 fetch('https://www.w3.org/', {
   resetCache: true,
