@@ -5,7 +5,7 @@
  * and setting the If-None-Match request header returns a 304 when resource has
  * not been modified.
  */
-const fetch = require('../');
+import fetch from '../fetch-filecache.js';
 
 fetch.setParameter('logToConsole', true);
 
