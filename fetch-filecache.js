@@ -5,12 +5,12 @@
  * @module fetch-filecache
  */
 
-const crypto = require('crypto');
-const URL = require('url');
-const filenamifyUrl = require('filenamify-url');
-const { rimraf } = require('rimraf');
-const path = require('path');
-const fs = require('fs');
+import crypto from 'node:crypto';
+import URL from 'node:url';
+import filenamifyUrl from 'filenamify-url';
+import { rimraf } from 'rimraf';
+import path from 'node:path';
+import fs from 'node:fs';
 
 let globalConfig = {
   cacheFolder: '.cache',
@@ -544,7 +544,8 @@ async function cacheFetch(url, options) {
   }
 }
 
-module.exports = cacheFetch;
-module.exports.setParameter = function (name, value) {
+cacheFetch.setParameter = function (name, value) {
   globalConfig[name] = value;
 }
+
+export default cacheFetch;

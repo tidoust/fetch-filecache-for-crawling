@@ -16,7 +16,7 @@
  * - an integer: Consider that cache entries are valid for the given period of
  *   time (in seconds)
  */
-const fetch = require('../');
+import fetch from '../fetch-filecache.js';
 
 async function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
